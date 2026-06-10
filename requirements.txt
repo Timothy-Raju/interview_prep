@@ -1,0 +1,5 @@
+streamlit>=1.20.0
+requests>=2.28.0
+# Optional (heavy): local Whisper for offline STT. Not recommended on Streamlit Cloud due to model sizes.
+# openai-whisper>=2023.9.29
+# soundfile>=0.12.1
