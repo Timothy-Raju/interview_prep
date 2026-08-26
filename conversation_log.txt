@@ -2176,3 +2176,39 @@ You are doing great! We don't need to use 'a' before 'ketchup' because it is an 
 "Do you like to add any other toppings to your food?"
 
 -----------------------------------------
+=========================================
+Session Timestamp: 2026-06-10 17:49:15
+Topic Focus: Casual Coffee Chat
+=========================================
+
+[USER SPOKE]:
+"han it was good I like some coffee"
+
+[MENTOR EVALUATION]:
+It is great to hear your week is going well! You can add a period between your sentences to make them clearer.
+
+[BETTER WAY TO SAY THIS]:
+"It has been good. I would like some coffee."
+
+[MENTOR NEXT QUESTION]:
+"Do you prefer to drink your coffee at home or at a cafe?"
+
+-----------------------------------------
+=========================================
+Session Timestamp: 2026-06-10 17:49:38
+Topic Focus: Casual Coffee Chat
+=========================================
+
+[USER SPOKE]:
+"I prefer to drink coffee at cafe"
+
+[MENTOR EVALUATION]:
+You are doing great! Just remember to add 'a' before 'cafe' to make it sound more natural.
+
+[BETTER WAY TO SAY THIS]:
+"I prefer to drink coffee at a cafe."
+
+[MENTOR NEXT QUESTION]:
+"That sounds lovely! What do you usually like to do while you are there?"
+
+-----------------------------------------

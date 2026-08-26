@@ -354,6 +354,8 @@
                 // Clear state slightly after sending
                 setTimeout(function() {
                     transcriptText.value = "";
+                    finalTranscript = "";
+                    interimTranscript = "";
                     sendBtn.disabled = true;
                     statusText.innerText = "Submitted successfully!";
                 }, 400);
